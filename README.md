@@ -1,5 +1,7 @@
 # Kapruka Flow AI
 
+**Portfolio case study:** [kapruka-flow-AI by Thanuka Ellepola](https://thanukaellepola.com/en/projects/kapruka-flow-ai) · [Professional portfolio](https://thanukaellepola.com/en)
+
 [![Kapruka Agent Challenge 2026](https://img.shields.io/badge/Kapruka-Agent%20Challenge%202026-red)](https://www.kapruka.com/contactUs/agentChallenge.html)
 [![MCP](https://img.shields.io/badge/Powered%20by-Kapruka%20MCP-blue)](https://mcp.kapruka.com/)
 [![FastAPI](https://img.shields.io/badge/Backend-FastAPI-009688)](https://fastapi.tiangolo.com/)
